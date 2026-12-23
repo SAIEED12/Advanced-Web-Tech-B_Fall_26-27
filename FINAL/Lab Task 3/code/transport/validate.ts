@@ -39,6 +39,7 @@ export function validate(values: FormValues): FormFaults {
     const routes = [
         "Uttara",
         "Mirpur",
+        "Dhanmondi",
         "Banasree",
         "Mohammadpur",
     ]
@@ -51,7 +52,7 @@ export function validate(values: FormValues): FormFaults {
     const slots = [
         "7:00 AM",
         "8:30 AM",
-        "10:00 PM",
+        "10:00 AM",
     ]
 
     if(!slots.includes(values.slot))

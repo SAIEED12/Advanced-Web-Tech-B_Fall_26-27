@@ -17,7 +17,7 @@ type FormFieldProps = {
 
 export default function FormField({
     label, name, type = "text", value, error, touched, onChange, onBlur, placeholder, children, }: FormFieldProps) {
-        const inputClass = error?"border-red-500 focus:ring-red-red-500":touched? "border-green-500 focus:ring-green-500"
+        const inputClass = error?"border-red-500 focus:ring-red-500":touched? "border-green-500 focus:ring-green-500"
         : "border-gray-300 focus:ring-blue-500";
         return(
             <div className="w-full">
@@ -33,7 +33,7 @@ export default function FormField({
                     placeholder={placeholder}
                     onChange={(e)=> onChange(e.target.value)}
                     onBlur={onBlur}
-                    className={`w-full rounded-lg border bg-white px-4 py-3 text-sm outline-none transition focus:ring-2${inputClass}`}
+                    className={`w-full rounded-lg border bg-white px-4 py-3 text-sm outline-none transition focus:ring-2 ${inputClass}`}
                     />
 
                 )}
